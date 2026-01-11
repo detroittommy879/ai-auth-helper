@@ -19,7 +19,7 @@ The `ai-auth-helper` skill helps developers add comprehensive AI model authentic
 
 3. **Enterprise deployments**: Support corporate/self-hosted AI deployments with well-known authentication
 
-4. **Free tier access**: Enable OpenCode free models and GitHub Copilot's "0x" pseudo-free models
+4. **Free tier access**: Enable OpenCode free models
 
 ## Installation
 
@@ -95,6 +95,19 @@ The skill is designed to be easily updated when new providers or authentication 
 2. New specialized providers can be added to `references/providers.md`
 3. New auth patterns can be added to `references/implementation.md`
 
+## Future Enhancements
+
+Potential additions (not yet tested):
+- **Cline's free models**: Integration with Cline's free tier offerings
+- **Qwen Code models**: Support for Qwen's code-specialized models
+- **Kilo Code models**: Integration with Kilo's coding models
+
+These features would follow the same authentication patterns established in this project.
+
 ## License
 
-This skill documentation is provided for implementing AI authentication. Follow respective provider's terms of service and security best practices.
+MIT License - See LICENSE file for details.
+
+This project includes code and patterns derived from [OpenCode](https://github.com/sst/opencode) (MIT License).
+
+Follow respective AI provider's terms of service and security best practices when implementing.
