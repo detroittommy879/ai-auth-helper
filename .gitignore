@@ -1,0 +1,31 @@
+# Claude Desktop Cache
+.claude/
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Node modules (if any future development)
+node_modules/
+
+# Temporary files
+*.tmp
+temp/
+tmp/

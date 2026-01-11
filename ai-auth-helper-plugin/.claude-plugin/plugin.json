@@ -1,0 +1,25 @@
+{
+  "name": "ai-auth-helper",
+  "version": "1.0.0",
+  "description": "Add AI model authentication to any project. Supports GitHub Copilot, Anthropic, OpenAI, OpenRouter, AWS Bedrock, Google Vertex, Cloudflare, and 50+ OpenAI-compatible providers. Uses OpenCode's proven 5-tier auth priority system.",
+  "author": {
+    "name": "AI Auth Helper Contributors"
+  },
+  "repository": "https://github.com/YOUR_USERNAME/ai-auth-helper",
+  "homepage": "https://github.com/YOUR_USERNAME/ai-auth-helper",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-plugin",
+    "authentication",
+    "ai",
+    "openai",
+    "anthropic",
+    "github-copilot",
+    "oauth",
+    "openrouter",
+    "bedrock",
+    "vertex-ai",
+    "multi-provider"
+  ]
+}
